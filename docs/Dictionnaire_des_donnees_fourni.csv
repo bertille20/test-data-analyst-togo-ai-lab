@@ -1,0 +1,9 @@
+﻿Fichier;Granularité attendue (à vérifier);Principales clés / variables;Points de vigilance à investiguer
+transactions_usagers.csv;Une ligne par transaction soumise;transaction_id, usager_id, service_id, commune_id, structure_id, dates;Doublons, valeurs manquantes, catégories non harmonisées, délais négatifs, tentatives nulles, cohérence des statuts.
+catalogue_services_numeriques.csv;Une ligne par service numérique;service_id, nom_service, domaine, type_service;Unicité des identifiants, cohérence des délais cibles, dates de lancement.
+structures_publiques.csv;Une ligne par structure publique;structure_id, commune_id, effectif_total, postes_numeriques;Relations structure-territoire, capacités et statuts.
+referentiel_territorial.csv;Une ligne par commune fictive;commune_id, commune, prefecture, region;Clés, libellés, cohérence des niveaux géographiques.
+couverture_connectivite.csv;Une ligne par commune et année de mesure;commune_id, année, couverture, débit;Valeurs manquantes, échelles et comparabilité temporelle.
+tickets_assistance.csv;Une ligne par ticket d'assistance;ticket_id, commune_id, service_id, dates, statut;Doublons, modalités incohérentes, délais impossibles, identifiants inconnus.
+enquete_satisfaction.csv;Une ligne par réponse d'enquête;reponse_id, usager_id, commune_id, service_id, scores;Échelle de notation, valeurs hors plage, biais de réponse et données manquantes.
+campagnes_sensibilisation.csv;Une ligne par campagne territorialisée;campagne_id, commune_id, dates, budget, portée, interactions;Valeurs négatives, budgets manquants, cohérence des ratios et attribution des effets.
