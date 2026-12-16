@@ -11,7 +11,6 @@ Test pratique Data Analyst, Togo AI Lab. Bertille ADJAKLY, décembre 2026.
 |---|---|
 | Tableau de bord fonctionnel (5 pages) | `dashboard/Tableau_de_Bord_Service.pbix` |
 | Aperçu du tableau de bord | `dashboard/Tableau_de_Bord_Service.pdf` |
-| Modèle Power BI sans données | `dashboard/Tableau_de_Bord_Service.pbit` |
 | Présentation de restitution | `livrables/Presentation_Bertille_ADJAKLY.pptx` (et `.pdf`) |
 | Note de synthèse (4 pages) | `livrables/Note_de_synthese_Bertille_ADJAKLY.pdf` (et `.docx`) |
 | Nettoyage et transformation (code M) | `powerquery/*.pq` (9 requêtes) |
@@ -28,7 +27,7 @@ Test pratique Data Analyst, Togo AI Lab. Bertille ADJAKLY, décembre 2026.
 │   ├── raw/          8 fichiers CSV d'origine
 │   └── clean/        8 tables préparées, exportées depuis Power BI
 ├── powerquery/       code M de chaque requête Power Query
-├── dashboard/        fichier .pbix, aperçu PDF, modèle .pbit, mesures DAX, thème
+├── dashboard/        fichier .pbix, aperçu PDF, mesures DAX, thème
 ├── docs/             fiches KPI, dictionnaire, modélisation, schéma
 └── livrables/        présentation et note de synthèse
 ```
